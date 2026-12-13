@@ -1,7 +1,7 @@
-import { query } from "./_generated/server";
+import { internalQuery } from "./_generated/server";
 
 /** Check env vars from QUERY runtime (V8) */
-export const checkEnvQuery = query({
+export const checkEnvQuery = internalQuery({
     args: {},
     handler: async () => {
         return {
@@ -16,7 +16,7 @@ export const checkEnvQuery = query({
 });
 
 /** Inspect all auth-related data */
-export const inspectAll = query({
+export const inspectAll = internalQuery({
     args: {},
     handler: async (ctx) => {
         // Get all users

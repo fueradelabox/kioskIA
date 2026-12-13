@@ -1,11 +1,11 @@
-import { mutation } from './_generated/server'
+import { internalMutation } from './_generated/server'
 import type { DataModel } from './_generated/dataModel'
 
 /**
  * Clear all data from the database. For local dev only.
- * Run via: npx convex run seed:clearAll
+ * Internal: not callable from clients. Run via: npx convex run reset:clearAll
  */
-export const clearAll = mutation({
+export const clearAll = internalMutation({
     args: {},
     handler: async (ctx) => {
         const tables = [

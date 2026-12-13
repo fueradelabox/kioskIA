@@ -1,11 +1,11 @@
-import { mutation } from './_generated/server'
+import { internalMutation } from './_generated/server'
 
 /**
- * Seed the database with test data.
+ * Seed the database with test data. Internal: not callable from clients.
  * Run from the Convex dashboard or via:
  *   npx convex run seed:seedDatabase
  */
-export const seedDatabase = mutation({
+export const seedDatabase = internalMutation({
     args: {},
     handler: async (ctx) => {
         // Check if data already exists
